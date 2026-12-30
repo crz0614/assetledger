@@ -1,0 +1,22 @@
+# Binaries
+/assetledger
+/bin/
+*.exe
+*.test
+*.out
+
+# Coverage
+coverage.out
+coverage.html
+
+# Local ledger and scan output
+assetledger.ledger.json
+*.report.html
+*.report.json
+*.report.md
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
